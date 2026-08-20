@@ -1,0 +1,53 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        primary: "#93000b",
+        "primary-container": "#b91c1c",
+        "on-primary": "#ffffff",
+        "on-primary-container": "#ffcdc7",
+        secondary: "#904d00",
+        "secondary-container": "#fe932c",
+        "on-secondary": "#ffffff",
+        "on-secondary-container": "#663500",
+        tertiary: "#3d4757",
+        "tertiary-container": "#555f6f",
+        "on-tertiary": "#ffffff",
+        surface: "#f8f9fa",
+        "surface-container": "#edeeef",
+        "surface-container-low": "#f3f4f5",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-high": "#e7e8e9",
+        "surface-container-highest": "#e1e3e4",
+        "surface-bright": "#f8f9fa",
+        "surface-dim": "#d9dadb",
+        "surface-variant": "#e1e3e4",
+        "on-surface": "#191c1d",
+        "on-surface-variant": "#5b403d",
+        background: "#f8f9fa",
+        "on-background": "#191c1d",
+        outline: "#8f6f6c",
+        "outline-variant": "#e4beb9",
+        error: "#ba1a1a",
+        "error-container": "#ffdad6",
+        "on-error": "#ffffff",
+        "inverse-surface": "#2e3132",
+        "inverse-on-surface": "#f0f1f2",
+        "inverse-primary": "#ffb4ab",
+        "primary-fixed": "#ffdad6",
+        "primary-fixed-dim": "#ffb4ab",
+        "secondary-fixed": "#ffdcc3",
+        "secondary-fixed-dim": "#ffb77d",
+        "tertiary-fixed": "#d9e3f6",
+        "tertiary-fixed-dim": "#bdc7d9",
+        whatsapp: "#25D366",
+      },
+    },
+  },
+  plugins: [],
+};
+
+export default config;
