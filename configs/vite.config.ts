@@ -4,7 +4,7 @@ import { resolve } from "path";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/vinayakamotors",
+  base: "/vinayaka_motors",
   resolve: {
     alias: {
       "@": resolve(__dirname, "./../src"),
