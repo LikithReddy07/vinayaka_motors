@@ -33,7 +33,7 @@ export default function Home() {
               </div>
             </div>
             <div className="flex items-center justify-center">
-              <img src="/vinayakamotors/bike.svg" alt="Sport motorcycle" className="w-full max-w-xs md:max-w-lg h-auto opacity-90 animate-bike-float" draggable={false} />
+              <img src="/vinayaka_motors/bike.svg" alt="Sport motorcycle" className="w-full max-w-xs md:max-w-lg h-auto opacity-90 animate-bike-float" draggable={false} />
             </div>
           </div>
         </header>
